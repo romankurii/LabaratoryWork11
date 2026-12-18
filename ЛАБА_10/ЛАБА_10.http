@@ -1,0 +1,6 @@
+@ЛАБА_10_HostAddress = http://localhost:5236
+
+GET {{ЛАБА_10_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
